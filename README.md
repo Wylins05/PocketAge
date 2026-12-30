@@ -38,18 +38,3 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-# PocketAge (Português)
-
-**Um endgame de bolso. A energia guardada é o seu poder — e nada funciona de graça.**
-
-O PocketAge adiciona uma pequena dimensão azul, a West, e uma progressão construída em cima de uma regra: poder é a energia que você acumulou. Seu equipamento não quebra e não funciona passivo. Vazio, não protege nada e não bate nada. Carregado, fica no nível do endgame mais forte que existe — exatamente enquanto a sua energia durar.
-
-Você começa simples: uma manivela e diamantes. Um diamante vira luz, e a luz vira energia no Altar do Oeste. Isso basta para começar. De onde a energia vem depois — seu próprio gerador, ou a rede de energia de um mod maior alimentando o altar — é você quem decide. O altar aceita FE de fora, então o PocketAge convive bem com mods de tecnologia em vez de substituí-los.
-
-O que espera na West é para você descobrir. O mod explica o mínimo de propósito: as descrições trazem números, e o resto você aprende jogando.
-
-Feito leve de propósito: o PocketAge foi desenhado e testado em aparelho fraco, pensando em jogar no mobile. Se o seu pack roda, ele roda.
-
-Para donos de pack: o equilíbrio é configurável. Ganho de energia, tamanho dos tanques, dano das armas, custos de defesa e custos de uso são multiplicadores na config, todos em 1x por padrão — o equilíbrio como foi desenhado. Recursos individuais também podem ser desligados para caber no seu pack.
-
-Baixe no [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pocketage). Se o PocketAge melhorou seu mundo, apoie o desenvolvimento no [Ko-fi](https://ko-fi.com/wylins05).
