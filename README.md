@@ -13,11 +13,11 @@ You start simple: a crank, and diamonds. At the Altar of the West, diamonds and 
 - **The West** — a blue dimension of its own, reached with a PocketWorld.
 - **Eight bosses** — Rich Man, Blue Golem, West Gunslinger, Blue Wither, Ninja, Zap, Mirror and The Terrible. Each one guards a fragment.
 - **PocketStar** — what the eight fragments become.
-- **Hero gear** — armor, sword and paxel that run on stored energy. Flight lives in the helmet.
-- **Hero Sphere** — captures mobs, wraps blocks and carries energy. One use at a time.
-- **West Cart and Express Rail** — a hover cart that locks onto rails and flies down the express line.
-- **WestGate** — a paired gate that moves energy, items, fluids and redstone between two points, with no buffer in between.
-- **Star Multiplier** — copies any item, priced by rarity, slowly and at serious energy cost.
+- **Hero gear** — armor, sword, paxel and a piercing pistol that run on stored energy. Flight lives in the helmet, so your elytra still fits. None of it accepts enchantments.
+- **Hero Sphere** — captures mobs, wraps blocks and carries energy. One use at a time. It can take a spawner; it cannot take a boss.
+- **West Cart and Express Rail** — a hover cart that locks onto rails and flies down the express line at 48 blocks per second.
+- **WestGate** — a paired gate that moves energy, items, fluids, gases and redstone between two points, with no buffer in between. One pair per channel.
+- **Star Multiplier** — copies clean items, priced by rarity, slowly and at serious energy cost. Feed it more energy and it copies faster. Pack makers decide what is off limits.
 - **West Solar Generator** — endgame generation that only works in the West.
 - **PocketBee** — a Productive Bees species, for packs that run it.
 
@@ -29,7 +29,7 @@ PocketAge was designed and tested on weak hardware, with mobile play in mind. If
 
 ## For pack makers
 
-Balance is configurable. Energy gain, tank sizes, weapon damage, defense costs and usage costs are multipliers in the config, all at 1x by default — the balance as designed. Individual features can also be switched off to fit your pack.
+Balance is configurable. Energy gain, tank sizes, weapon damage, defense costs and usage costs are multipliers in the config, all at 1x by default — the balance as designed. Individual features (solar generator, WestGate, sphere capture, helmet flight, force field, Star Multiplier) can also be switched off to fit your pack, and the Star Multiplier has a non-duplicable list for pack makers.
 
 ## Download
 
