@@ -2,11 +2,7 @@
 
 **A pocket-sized endgame. Stored energy is your power — and nothing works for free.**
 
-[![CurseForge](https://img.shields.io/badge/CurseForge-PocketAge-orange)](https://www.curseforge.com/minecraft/mc-mods/pocketage)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-wylins05-ff5e5b)](https://ko-fi.com/wylins05)
-![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-green)
-![NeoForge](https://img.shields.io/badge/NeoForge-21.1-blue)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
+![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-green) ![NeoForge](https://img.shields.io/badge/Loader-NeoForge-orange) [![Download on CurseForge](https://img.shields.io/badge/Download-CurseForge-f16436)](https://www.curseforge.com/minecraft/mc-mods/pocketage)
 
 PocketAge adds a small blue dimension, the West, and a progression built around one rule: power is the energy you have stored. Your gear does not break and does not work passively. Empty, it protects nothing and hits for nothing. Charged, it stands with the strongest endgame gear out there — for exactly as long as your energy lasts.
 
