@@ -1,14 +1,27 @@
 # PocketAge
 
-**A pocket-sized endgame. Stored energy is your power — and nothing works for free.**
-
 ![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-green) ![NeoForge](https://img.shields.io/badge/Loader-NeoForge-orange) [![Download on CurseForge](https://img.shields.io/badge/Download-CurseForge-f16436)](https://www.curseforge.com/minecraft/mc-mods/pocketage) [![Ko-fi](https://img.shields.io/badge/Ko--fi-wylins05-ff5e5b)](https://ko-fi.com/wylins05)
 
-PocketAge adds a small blue dimension, the West, and a progression built around one rule: power is the energy you have stored. Your gear does not break and does not work passively. Empty, it protects nothing and hits for nothing. Charged, it stands with the strongest endgame gear out there — for exactly as long as your energy lasts.
+**A pocket-sized endgame. Stored energy is your power — and nothing works for free.**
 
-You start simple: a crank, and diamonds. One diamond becomes light, and light becomes energy at the Altar of the West. That is enough to begin. Where the energy comes from later — your own generator, or a bigger mod's power grid feeding the altar — is up to you. The altar accepts FE from outside, so PocketAge sits comfortably next to tech mods instead of replacing them.
+PocketAge adds a blue dimension, the West, and a progression built around one rule: power is the energy you have stored. Your gear does not break and does not work passively. Empty, it protects nothing and hits for nothing. Charged, it stands with the strongest endgame gear out there — for exactly as long as your energy lasts.
 
-What waits in the West is yours to discover. The mod explains as little as possible on purpose: tooltips carry numbers, and the rest you learn by playing.
+You start simple: a crank, and diamonds. At the Altar of the West, diamonds and cranking become stored energy. That is enough to begin. Where the energy comes from later — your own generator, or a bigger mod's power grid feeding the altar — is up to you. The altar accepts FE from outside, so PocketAge sits comfortably next to tech mods instead of replacing them.
+
+## What's inside
+
+- **The West** — a blue dimension of its own, reached with a PocketWorld.
+- **Eight bosses** — Rich Man, Blue Golem, West Gunslinger, Blue Wither, Ninja, Zap, Mirror and The Terrible. Each one guards a fragment.
+- **PocketStar** — what the eight fragments become.
+- **Hero gear** — armor, sword and paxel that run on stored energy. Flight lives in the helmet.
+- **Hero Sphere** — captures mobs, wraps blocks and carries energy. One use at a time.
+- **West Cart and Express Rail** — a hover cart that locks onto rails and flies down the express line.
+- **WestGate** — a paired gate that moves energy, items, fluids and redstone between two points, with no buffer in between.
+- **Star Multiplier** — copies any item, priced by rarity, slowly and at serious energy cost.
+- **West Solar Generator** — endgame generation that only works in the West.
+- **PocketBee** — a Productive Bees species, for packs that run it.
+
+The mod explains as little as possible on purpose: tooltips carry numbers, and the rest you learn by playing.
 
 ## Built light
 
@@ -31,6 +44,3 @@ English, Português, Español, 中文.
 ## License
 
 MIT. See [LICENSE](LICENSE).
-
----
-
